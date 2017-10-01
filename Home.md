@@ -7,6 +7,7 @@
  - ~~Logout Functionality~~
  - ~~Ajax Support~~
  - Social Account linking
+ - See Connections
 
 
 ### Non-Functional
