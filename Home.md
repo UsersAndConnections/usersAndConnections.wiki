@@ -1,6 +1,6 @@
 ### Functional Requirements
 
- - Login with MySQL Database Connection
+ - [s]Login with MySQL Database Connection[/s]
  - Edit User Information
  - Search a User By Any Field
  - Send Notification to User By "Poking"
@@ -10,8 +10,8 @@
 
 
 Non-Functional
- - Angular2 Frontend w/ Bootstrap
- - Secure Functionality (Passwords)
- - Mobile Friendly
+ - [s]Angular2 Frontend w/ Bootstrap[/s]
+ - [s]Secure Functionality (Passwords)[/s]
+ - [s]Mobile Friendly[/s]
  - Stable Application
- - Friendly UI
+ - [s]Friendly UI[/s]
