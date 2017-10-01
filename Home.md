@@ -1,8 +1,8 @@
 ### Functional Requirements
 
  - ~~Login with MySQL Database Connection~~
- - Edit User Information
- - Search a User By Any Field
+ - ~~Edit User Information~~
+ - ~~Search a User By Any Field~~
  - Send Notification to User By "Poking"
  - ~~Logout Functionality~~
  - ~~Ajax Support~~
