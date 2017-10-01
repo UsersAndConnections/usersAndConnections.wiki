@@ -9,7 +9,7 @@
  - Social Account linking
 
 
-Non-Functional
+### Non-Functional
  - ~~Angular2 Frontend w/ Bootstrap~~
  - ~~Secure Functionality (Passwords)~~
  - ~~Mobile Friendly~~
