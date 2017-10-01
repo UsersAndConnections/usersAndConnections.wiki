@@ -12,6 +12,6 @@
 ### Non-Functional
  - ~~Angular2 Frontend w/ Bootstrap~~
  - ~~Secure Functionality (Passwords)~~
- - ~~Mobile Friendly~~
+ - Mobile Friendly
  - ~~Stable Application~~
  - ~~Friendly UI~~
