@@ -4,8 +4,8 @@
  - Edit User Information
  - Search a User By Any Field
  - Send Notification to User By "Poking"
- - Logout Functionality
- - Ajax Support
+ - ~~Logout Functionality~~
+ - ~~Ajax Support~~
  - Social Account linking
 
 
@@ -13,5 +13,5 @@
  - ~~Angular2 Frontend w/ Bootstrap~~
  - ~~Secure Functionality (Passwords)~~
  - ~~Mobile Friendly~~
- - Stable Application
+ - ~~Stable Application~~
  - ~~Friendly UI~~
