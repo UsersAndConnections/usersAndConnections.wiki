@@ -1,8 +1,6 @@
-Learning Angular2: 2.5hrs
+Learning NodeJS + Node MySQL ORM: 2.75hrs
 
-Learning NodeJS MySQL ORM: 2.75hrs
-
-Learning Angular2: 3.5Hrs
+Learning Angular2: 4.5Hrs
 
 Coding NodeJS API: 1.5Hrs
 
